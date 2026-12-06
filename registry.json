@@ -770,5 +770,53 @@
     "Published": "2026-11-19T22:15:07.4700057+00:00",
     "GameAppId": "251570",
     "DownloadUrl": "https://github.com/SecretFourStudios/modpacklink-packs/releases/download/pack-92935-v1.0.0/92935-7D2D.QoL.GV.v3.4.-v1.0.0.zip"
+  },
+  "98944": {
+    "Id": "18f1b711-eee9-4028-8076-6ded8b849a2a",
+    "Code": "98944",
+    "Name": "Ready or Not V1.6",
+    "Game": "Ready or Not",
+    "Version": "1.0.0",
+    "Files": [
+      {
+        "RelativePath": "pakchunk250-GA12_Mag15_P.pak",
+        "Sha256": "EE64E63EBBBA160221642CEDCFFC62864E2759C8F4634D7C59B6BBA9143B3DAD"
+      },
+      {
+        "RelativePath": "pakchunk251-GA12LL_Mag15_P.pak",
+        "Sha256": "6022693B9E8567F8B38467635EBD2F8F3661A792473761E9755D40C713674A43"
+      },
+      {
+        "RelativePath": "pakchunk99-Mods_NoMercy_P.pak",
+        "Sha256": "F10B69B81452354620EC13F315C45F0D2E26913D3371D47E7220BFF41F32B990"
+      },
+      {
+        "RelativePath": "pakchunk99-Mods_OCC_Slots_35_1.6_P.pak",
+        "Sha256": "6420BAB4C56CB84CF06EFB95D603D11BC0395AF2ABFA0F48F7BBB55356058A34"
+      },
+      {
+        "RelativePath": "pakchunk99-Mod_PlayerLimitEditor.pak",
+        "Sha256": "CFA95C9F5A807D1C285774A3CAB064043E3AE246A1918D46310525A1A715B32F"
+      },
+      {
+        "RelativePath": "pakchunk99-Mod_SimpleBlueprintLoader.pak",
+        "Sha256": "1B48EA4D5B17FA5ABA2CC52C5556CB37846E20C137858EDFB8719D500DCE7A32"
+      },
+      {
+        "RelativePath": "pakchunk99-Mod_SimpleModMenu.pak",
+        "Sha256": "4255C8FCCAC11762743039CCCF905E4F2C315641E76D630A148DB121AC8AFD45"
+      },
+      {
+        "RelativePath": "pakchunk999-KFC_Gas_Mask_Coexistence_P.pak",
+        "Sha256": "A96E36DE7672A5E87B4001328698A788A971A8F972B6A2D3554920BB72C262DD"
+      },
+      {
+        "RelativePath": "pakchunk999-KFC_GOOGLE_Stun_Grenades_P.pak",
+        "Sha256": "9CE60B4FD99EAAE841CE4AD0ECBF77B97A8EE3F6ACEADE05D9AEC0634CB6E476"
+      }
+    ],
+    "Published": "2026-12-06T08:42:46.5408003+00:00",
+    "GameAppId": "1144200",
+    "DownloadUrl": "https://github.com/SecretFourStudios/modpacklink-packs/releases/download/pack-98944-v1.0.0/98944-Ready.or.Not.V1.6-v1.0.0.zip"
   }
 }
