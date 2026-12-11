@@ -776,15 +776,19 @@
     "Code": "98944",
     "Name": "Ready or Not V1.6",
     "Game": "Ready or Not",
-    "Version": "1.0.0",
+    "Version": "1.0.1",
     "Files": [
       {
-        "RelativePath": "pakchunk250-GA12_Mag15_P.pak",
-        "Sha256": "EE64E63EBBBA160221642CEDCFFC62864E2759C8F4634D7C59B6BBA9143B3DAD"
+        "RelativePath": "pakchunk99-CezySprint_P.pak",
+        "Sha256": "FF61331E286FD2CF75E4BC7B21D211EC0B366D80D4D0AC45C551B95A1715212F"
       },
       {
-        "RelativePath": "pakchunk251-GA12LL_Mag15_P.pak",
-        "Sha256": "6022693B9E8567F8B38467635EBD2F8F3661A792473761E9755D40C713674A43"
+        "RelativePath": "pakchunk99-FixAmmoUI_P.pak",
+        "Sha256": "E5C3DAD77B0655E3DAD2950FCA878FEFA77C41DAF6AE79407D6DE2DFC5AE2C73"
+      },
+      {
+        "RelativePath": "pakchunk99-FixOwnerView_P.pak",
+        "Sha256": "F947601B772ABC07326C381C861A0611A7868B3BB18978674DD62446BC14D2CB"
       },
       {
         "RelativePath": "pakchunk99-Mods_NoMercy_P.pak",
@@ -795,8 +799,20 @@
         "Sha256": "6420BAB4C56CB84CF06EFB95D603D11BC0395AF2ABFA0F48F7BBB55356058A34"
       },
       {
+        "RelativePath": "pakchunk99-Mods_TacticalBalaclavaPack_P.pak",
+        "Sha256": "FFF5CA0E364007ED7FBFB1F15EC84E199DC0B9DE9EA82DD1926CAF47B9C0BA41"
+      },
+      {
         "RelativePath": "pakchunk99-Mod_PlayerLimitEditor.pak",
         "Sha256": "CFA95C9F5A807D1C285774A3CAB064043E3AE246A1918D46310525A1A715B32F"
+      },
+      {
+        "RelativePath": "pakchunk99-Mod_ReconDrone_P.pak",
+        "Sha256": "82B1FC9F3998649FC99D2166194BBB0D8D5B8E7540219F69091394E27FE350DA"
+      },
+      {
+        "RelativePath": "pakchunk99-Mod_ReconRobot_P.pak",
+        "Sha256": "2D14121ECA1C599D04295B416AFFF138394B45FDA4549AAB45D5287836B39143"
       },
       {
         "RelativePath": "pakchunk99-Mod_SimpleBlueprintLoader.pak",
@@ -807,16 +823,32 @@
         "Sha256": "4255C8FCCAC11762743039CCCF905E4F2C315641E76D630A148DB121AC8AFD45"
       },
       {
-        "RelativePath": "pakchunk999-KFC_Gas_Mask_Coexistence_P.pak",
-        "Sha256": "A96E36DE7672A5E87B4001328698A788A971A8F972B6A2D3554920BB72C262DD"
+        "RelativePath": "pakchunk99-Mod_SquidIsland_P.pak",
+        "Sha256": "E3BEA3C6322C0013B6660590E9A2DC9E2A7C4A180CE3B016B5FA8E1AD5CABE1B"
       },
       {
-        "RelativePath": "pakchunk999-KFC_GOOGLE_Stun_Grenades_P.pak",
-        "Sha256": "9CE60B4FD99EAAE841CE4AD0ECBF77B97A8EE3F6ACEADE05D9AEC0634CB6E476"
+        "RelativePath": "pakchunk999-Mods-BravoGen12Redux_P.pak",
+        "Sha256": "086C7C57C16E0D957CAE6B57153D2BD3A1133FD12096EA59B801D60D7B1DBBE9"
+      },
+      {
+        "RelativePath": "pakchunk999-Mods_Bravo_AR_Attachments_P.pak",
+        "Sha256": "A310F68E1224BD397534BB22FD953F01EDC89B3CDAF05BB8D1DBA82C2D8DFE51"
+      },
+      {
+        "RelativePath": "pakchunk999-YU_Attachment01_Fixed_P.pak",
+        "Sha256": "B227E9D32D837849A1022CBAE1806F4F096247920116821DA9BDC1D20821E95D"
+      },
+      {
+        "RelativePath": "pakchunk9999-Mods_Bravo_Blueprints_Attachments_DLC4_P.pak",
+        "Sha256": "3543C8A680B9404CD9EA5A98C3A3CB4FF0B850DA566F69849FCCDD60703DFE66"
+      },
+      {
+        "RelativePath": "pakchunk99998-Mods_IRStrobe.pak",
+        "Sha256": "6514991C3A2A32E5D50BB0909B56BD82EE9A9DEE5E385EFE1A78F0E847B97537"
       }
     ],
-    "Published": "2026-12-06T08:42:46.5408003+00:00",
+    "Published": "2026-12-11T17:13:02.0142904+00:00",
     "GameAppId": "1144200",
-    "DownloadUrl": "https://github.com/SecretFourStudios/modpacklink-packs/releases/download/pack-98944-v1.0.0/98944-Ready.or.Not.V1.6-v1.0.0.zip"
+    "DownloadUrl": "https://github.com/SecretFourStudios/modpacklink-packs/releases/download/pack-98944-v1.0.1/98944-Ready.or.Not.V1.6-v1.0.1.zip"
   }
 }
